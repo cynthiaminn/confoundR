@@ -1,14 +1,29 @@
-Package: confoundR
-Title: What the Package Does (One Line, Title Case)
-Version: 0.0.0.9000
-Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+Package: confoundr
+Title: Exploring Covariate Adjustment in Regression Models
+Version: 0.1.0
+Authors@R: c(
+    person("Mona", "Rosanally",
+           email = "229026339+mona-ro@users.noreply.github.com",
+           role = c("aut", "cre")),
+    person("Cynthia", "Min",
+           role = "aut"))
+Description: Provides tools for exploring changes in exposure estimates
+    across regression models through individual and sequential
+    covariate adjustment. Supports linear and logistic regression,
+    generates comparison tables, and visualizes changes in exposure
+    estimates with confidence intervals.
+License: MIT + file LICENSE
 Encoding: UTF-8
+Config/roxygen2/version: 8.1.2
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.0.0
+Imports:
+    stats,
+    ggplot2,
+    rlang,
+    utils
 Depends: 
     R (>= 3.5)
 LazyData: true
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
